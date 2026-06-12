@@ -1,0 +1,10 @@
+{
+  "pick_source": "Koppelingsbron onthouden",
+  "drop_symlink": "Symbolische koppeling maken",
+  "drop_junction": "Directoryverbinding maken",
+  "clear_source": "Koppelingsbron vergeten",
+  "error_title": "LSENext",
+  "source_required": "Onthoud eerst een koppelingsbron voordat u een koppeling maakt.",
+  "destination_exists": "Er bestaat al een item met deze naam op de bestemming.",
+  "junction_dirs_only": "Een directoryverbinding kan alleen naar een directory verwijzen."
+}
