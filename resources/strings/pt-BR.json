@@ -1,0 +1,10 @@
+{
+  "pick_source": "Memorizar origem do link",
+  "drop_symlink": "Criar link simbólico",
+  "drop_junction": "Criar junção de diretório",
+  "clear_source": "Esquecer origem do link",
+  "error_title": "LSENext",
+  "source_required": "Memorize uma origem do link antes de criar um link.",
+  "destination_exists": "Já existe um item com esse nome no destino.",
+  "junction_dirs_only": "A junção de diretório só pode apontar para diretórios."
+}
