@@ -1,0 +1,10 @@
+{
+  "pick_source": "Zapamiętaj źródło linku",
+  "drop_symlink": "Utwórz link symboliczny",
+  "drop_junction": "Utwórz połączenie katalogu",
+  "clear_source": "Zapomnij źródło linku",
+  "error_title": "LSENext",
+  "source_required": "Najpierw zapamiętaj źródło linku, a potem utwórz link.",
+  "destination_exists": "W miejscu docelowym istnieje już element o tej nazwie.",
+  "junction_dirs_only": "Połączenie katalogu może wskazywać tylko katalog."
+}
