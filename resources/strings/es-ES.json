@@ -1,0 +1,10 @@
+{
+  "pick_source": "Guardar origen del vínculo",
+  "drop_symlink": "Crear vínculo simbólico",
+  "drop_junction": "Crear unión de directorios",
+  "clear_source": "Olvidar origen del vínculo",
+  "error_title": "LSENext",
+  "source_required": "Guarde primero el origen del vínculo antes de crear un vínculo.",
+  "destination_exists": "Ya existe un elemento con ese nombre en el destino.",
+  "junction_dirs_only": "Una unión de directorios solo puede apuntar a directorios."
+}
