@@ -1,0 +1,10 @@
+{
+  "pick_source": "Simpan sumber tautan",
+  "drop_symlink": "Buat tautan simbolis",
+  "drop_junction": "Buat persimpangan direktori",
+  "clear_source": "Lupakan sumber tautan",
+  "error_title": "LSENext",
+  "source_required": "Simpan sumber tautan sebelum membuat tautan.",
+  "destination_exists": "Sudah ada item dengan nama yang sama di tujuan.",
+  "junction_dirs_only": "Persimpangan direktori hanya dapat menunjuk ke direktori."
+}
