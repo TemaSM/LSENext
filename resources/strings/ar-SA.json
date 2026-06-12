@@ -1,0 +1,10 @@
+{
+  "pick_source": "تذكّر مصدر الرابط",
+  "drop_symlink": "إنشاء رابط رمزي",
+  "drop_junction": "إنشاء نقطة وصل للمجلد",
+  "clear_source": "نسيان مصدر الرابط",
+  "error_title": "LSENext",
+  "source_required": "تذكّر مصدر الرابط قبل إنشاء الرابط.",
+  "destination_exists": "يوجد في الوجهة عنصر بالاسم نفسه بالفعل.",
+  "junction_dirs_only": "يمكن أن تشير نقطة وصل المجلد إلى مجلد فقط."
+}
