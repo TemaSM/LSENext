@@ -1,0 +1,10 @@
+{
+  "pick_source": "Bağlantı kaynağını hatırla",
+  "drop_symlink": "Sembolik bağlantı oluştur",
+  "drop_junction": "Dizin birleşimi oluştur",
+  "clear_source": "Bağlantı kaynağını unut",
+  "error_title": "LSENext",
+  "source_required": "Bağlantı oluşturmadan önce bir bağlantı kaynağını hatırlayın.",
+  "destination_exists": "Hedefte aynı ada sahip bir öğe zaten var.",
+  "junction_dirs_only": "Dizin birleşimi yalnızca bir dizini hedefleyebilir."
+}
