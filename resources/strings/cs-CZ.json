@@ -1,0 +1,10 @@
+{
+  "pick_source": "Zapamatovat zdroj odkazu",
+  "drop_symlink": "Vytvořit symbolický odkaz",
+  "drop_junction": "Vytvořit spojení adresáře",
+  "clear_source": "Zapomenout zdroj odkazu",
+  "error_title": "LSENext",
+  "source_required": "Před vytvořením odkazu nejprve zapamatujte zdroj odkazu.",
+  "destination_exists": "V cíli už existuje položka se stejným názvem.",
+  "junction_dirs_only": "Spojení adresáře může odkazovat jen na adresář."
+}
