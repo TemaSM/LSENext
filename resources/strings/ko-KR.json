@@ -1,0 +1,10 @@
+{
+  "pick_source": "링크 원본 저장",
+  "drop_symlink": "심볼릭 링크 만들기",
+  "drop_junction": "디렉터리 정션 만들기",
+  "clear_source": "링크 원본 지우기",
+  "error_title": "LSENext",
+  "source_required": "링크를 만들기 전에 링크 원본을 먼저 저장하세요.",
+  "destination_exists": "대상 위치에 같은 이름의 항목이 이미 있습니다.",
+  "junction_dirs_only": "디렉터리 정션은 디렉터리만 대상으로 지정할 수 있습니다."
+}
