@@ -1,0 +1,10 @@
+{
+  "pick_source": "Ghi nhớ nguồn liên kết",
+  "drop_symlink": "Tạo liên kết tượng trưng",
+  "drop_junction": "Tạo điểm nối thư mục",
+  "clear_source": "Quên nguồn liên kết",
+  "error_title": "LSENext",
+  "source_required": "Hãy ghi nhớ nguồn liên kết trước khi tạo liên kết.",
+  "destination_exists": "Đích đã có mục cùng tên.",
+  "junction_dirs_only": "Điểm nối thư mục chỉ có thể trỏ đến thư mục."
+}
