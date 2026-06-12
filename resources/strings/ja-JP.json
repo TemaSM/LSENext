@@ -1,0 +1,10 @@
+{
+  "pick_source": "リンク元を記憶",
+  "drop_symlink": "シンボリック リンクを作成",
+  "drop_junction": "ディレクトリ ジャンクションを作成",
+  "clear_source": "リンク元を消去",
+  "error_title": "LSENext",
+  "source_required": "リンクを作成する前に、リンク元を記憶してください。",
+  "destination_exists": "作成先に同じ名前の項目が既に存在します。",
+  "junction_dirs_only": "ディレクトリ ジャンクションのターゲットにはディレクトリのみを指定できます。"
+}
