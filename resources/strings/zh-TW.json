@@ -1,0 +1,10 @@
+{
+  "pick_source": "選取連結來源",
+  "drop_symlink": "建立符號連結",
+  "drop_junction": "建立目錄連接點",
+  "clear_source": "清除連結來源",
+  "error_title": "LSENext",
+  "source_required": "請先選取連結來源，再建立連結。",
+  "destination_exists": "目標位置已存在同名項目。",
+  "junction_dirs_only": "目錄連接點只能指向目錄。"
+}
