@@ -1,0 +1,10 @@
+{
+  "pick_source": "Hivatkozás forrásának megjegyzése",
+  "drop_symlink": "Szimbolikus hivatkozás létrehozása",
+  "drop_junction": "Címtár-csomópont létrehozása",
+  "clear_source": "Hivatkozás forrásának elfelejtése",
+  "error_title": "LSENext",
+  "source_required": "Hivatkozás létrehozása előtt jegyezze meg a hivatkozás forrását.",
+  "destination_exists": "A célhelyen már létezik ilyen nevű elem.",
+  "junction_dirs_only": "A címtár-csomópont csak címtárra mutathat."
+}
