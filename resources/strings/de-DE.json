@@ -1,0 +1,10 @@
+{
+  "pick_source": "Linkquelle merken",
+  "drop_symlink": "Symbolische Verknüpfung erstellen",
+  "drop_junction": "Verzeichnisverbindung erstellen",
+  "clear_source": "Linkquelle vergessen",
+  "error_title": "LSENext",
+  "source_required": "Merken Sie zuerst eine Linkquelle, bevor Sie eine Verknüpfung erstellen.",
+  "destination_exists": "Das Ziel enthält bereits ein Element mit diesem Namen.",
+  "junction_dirs_only": "Eine Verzeichnisverbindung kann nur auf ein Verzeichnis verweisen."
+}
