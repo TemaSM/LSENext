@@ -1,0 +1,10 @@
+{
+  "pick_source": "Memorizza origine del collegamento",
+  "drop_symlink": "Crea collegamento simbolico",
+  "drop_junction": "Crea giunzione di directory",
+  "clear_source": "Dimentica origine del collegamento",
+  "error_title": "LSENext",
+  "source_required": "Memorizza un'origine del collegamento prima di creare un collegamento.",
+  "destination_exists": "Nella destinazione esiste già un elemento con questo nome.",
+  "junction_dirs_only": "Una giunzione di directory può puntare solo a una directory."
+}
